@@ -1,0 +1,3 @@
+# Apache: poprawny typ MIME dla WebAssembly (wymaga AllowOverride FileInfo).
+# Bez tego glue emscriptena przełącza się na wolniejsze ładowanie przez ArrayBuffer.
+AddType application/wasm .wasm

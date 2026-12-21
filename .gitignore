@@ -1,0 +1,6 @@
+# Stan adresów IP i dziennik zdarzeń – dane runtime, tworzone automatycznie
+/data/ips/*
+/data/logs/*
+
+# Lokalne ustawienia Claude Code
+/.claude/
